@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://broccolito.github.io/gptr/sitemap.xml
