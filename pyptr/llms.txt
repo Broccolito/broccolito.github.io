@@ -1,0 +1,1 @@
+The pyptr documentation has moved to https://team-peter.github.io/pyptr/llms.txt
